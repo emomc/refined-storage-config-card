@@ -1,0 +1,14 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+issueTrackerURL = "https://github.com/refinedmods/refinedstorage"
+license="MIT"
+[[mods]]
+modId = "refinedstorage"
+version = "${version}"
+displayName = "Refined Storage"
+displayURL = "https://refinedmods.com/refined-storage"
+logoFile = "logo.png"
+authors = "Refined Mods"
+description = '''
+An elegant solution to your hoarding problem
+'''

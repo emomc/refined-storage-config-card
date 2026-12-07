@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "refinedstorage",
+  "ingredients": [
+    {
+      "tag": "refinedstorage:grid"
+    },
+    {
+      "tag": "forge:dyes/red"
+    }
+  ],
+  "result": {
+    "item": "refinedstorage:red_grid"
+  }
+}

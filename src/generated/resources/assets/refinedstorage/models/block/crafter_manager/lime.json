@@ -1,0 +1,13 @@
+{
+  "parent": "refinedstorage:block/cube_north_cutout",
+  "textures": {
+    "cutout": "refinedstorage:block/crafter_manager/cutouts/lime",
+    "down": "refinedstorage:block/bottom",
+    "east": "refinedstorage:block/crafter_manager/right",
+    "north": "refinedstorage:block/crafter_manager/front",
+    "particle": "refinedstorage:block/crafter_manager/right",
+    "south": "refinedstorage:block/crafter_manager/back",
+    "up": "refinedstorage:block/crafter_manager/top",
+    "west": "refinedstorage:block/crafter_manager/left"
+  }
+}

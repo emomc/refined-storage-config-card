@@ -1,0 +1,66 @@
+apply from: "https://raw.githubusercontent.com/refinedmods/refinedarchitect/v0.7.1/helper.gradle"
+
+// TODO: remove in 1.21
+ext {
+    forgeVersion = "47.1.0"
+}
+
+repositories {
+    maven {
+        name = 'JEI'
+        url = "https://maven.blamejared.com/"
+    }
+    maven {
+        url "https://www.cursemaven.com"
+        content {
+            includeGroup "curse.maven"
+        }
+    }
+    maven {
+        name = 'Curios'
+        url = "https://maven.theillusivec4.top/"
+    }
+}
+
+group = 'com.refinedmods'
+version = '1.12.4'
+
+forgeProject("refinedstorage")
+
+archivesBaseName = 'refinedstorage'
+
+enablePublishing()
+enableCurseForge(243076)
+enableModrinth("KDvYkUg3")
+enableJavadoc()
+enableSonarQube("refinedmods_refinedstorage")
+
+dependencies {
+    compileOnly fg.deobf("mezz.jei:jei-1.20.1-common-api:15.2.0.22")
+    compileOnly fg.deobf("mezz.jei:jei-1.20.1-forge-api:15.2.0.22")
+    runtimeOnly fg.deobf("mezz.jei:jei-1.20.1-forge:15.2.0.22")
+
+    compileOnly fg.deobf('curse.maven:mouse-tweaks-60089:4581240')
+
+    compileOnly fg.deobf('curse.maven:crafting-tweaks-233071:4596466')
+
+    implementation fg.deobf("top.theillusivec4.curios:curios-forge:5.2.0-beta.3+1.20.1")
+}
+
+// TODO: remove in 1.21
+minecraft {
+    runs {
+        server {
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${buildDir}/createSrgToMcp/output.srg"
+        }
+        client {
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${buildDir}/createSrgToMcp/output.srg"
+        }
+        data {
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${buildDir}/createSrgToMcp/output.srg"
+        }
+    }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "refinedstorage",
+  "ingredients": [
+    {
+      "tag": "refinedstorage:crafting_monitor"
+    },
+    {
+      "tag": "forge:dyes/light_gray"
+    }
+  ],
+  "result": {
+    "item": "refinedstorage:light_gray_crafting_monitor"
+  }
+}

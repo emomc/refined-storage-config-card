@@ -1,0 +1,13 @@
+{
+  "parent": "refinedstorage:block/cube_north_cutout",
+  "textures": {
+    "cutout": "refinedstorage:block/fluid_grid/cutouts/magenta",
+    "down": "refinedstorage:block/bottom",
+    "east": "refinedstorage:block/fluid_grid/right",
+    "north": "refinedstorage:block/fluid_grid/front",
+    "particle": "refinedstorage:block/fluid_grid/right",
+    "south": "refinedstorage:block/fluid_grid/back",
+    "up": "refinedstorage:block/fluid_grid/top",
+    "west": "refinedstorage:block/fluid_grid/left"
+  }
+}

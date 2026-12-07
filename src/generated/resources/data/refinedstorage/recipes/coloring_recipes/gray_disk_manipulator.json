@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "refinedstorage",
+  "ingredients": [
+    {
+      "tag": "refinedstorage:disk_manipulator"
+    },
+    {
+      "tag": "forge:dyes/gray"
+    }
+  ],
+  "result": {
+    "item": "refinedstorage:gray_disk_manipulator"
+  }
+}

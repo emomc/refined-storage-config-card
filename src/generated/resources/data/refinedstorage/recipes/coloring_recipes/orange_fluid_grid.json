@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "refinedstorage",
+  "ingredients": [
+    {
+      "tag": "refinedstorage:fluid_grid"
+    },
+    {
+      "tag": "forge:dyes/orange"
+    }
+  ],
+  "result": {
+    "item": "refinedstorage:orange_fluid_grid"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "refinedstorage:item/security_card_inactive"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "refinedstorage:active": 0
+      },
+      "model": "refinedstorage:item/security_card_inactive"
+    },
+    {
+      "predicate": {
+        "refinedstorage:active": 1
+      },
+      "model": "refinedstorage:item/security_card_active"
+    }
+  ]
+}

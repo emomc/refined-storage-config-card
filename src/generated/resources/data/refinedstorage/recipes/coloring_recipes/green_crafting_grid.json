@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "refinedstorage",
+  "ingredients": [
+    {
+      "tag": "refinedstorage:crafting_grid"
+    },
+    {
+      "tag": "forge:dyes/green"
+    }
+  ],
+  "result": {
+    "item": "refinedstorage:green_crafting_grid"
+  }
+}
